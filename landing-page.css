@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 60px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+header nav a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    position: relative;
+}
+
+header nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #00adb5;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(120deg, #1f1f1f, #2c5364);
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    color: white;
+}
+
+/* Layout */
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* TEXT */
+.text h1 {
+    font-size: 55px;
+    background: linear-gradient(to right, #00adb5, #00fff7);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.text p {
+    margin: 15px 0;
+    max-width: 420px;
+    line-height: 1.6;
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #00adb5, #007bff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,173,181,0.4);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0,173,181,0.7);
+}
+
+/* IMAGE (Main Attraction 🔥) */
+.image img {
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    animation: float 4s ease-in-out infinite;
+    transition: 0.4s;
+}
+
+.image img:hover {
+    transform: scale(1.05);
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 60px;
+    gap: 60px;
+    background: #f5f7fa;
+}
+
+/* Glass effect box */
+.about-text {
+    background: rgba(255,255,255,0.7);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.about-text p {
+    line-height: 1.6;
+}
+
+/* About Image */
+.about-img img {
+    width: 260px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.about-img img:hover {
+    transform: rotate(-2deg) scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
